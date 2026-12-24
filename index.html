@@ -68,16 +68,19 @@
     <section id="about" class="pt-36 pb-24 px-4 max-w-6xl mx-auto flex flex-col-reverse md:flex-row items-center justify-between gap-12">
         <div class="md:w-2/3 text-center md:text-left">
             <div class="inline-block px-3.5 py-1 mb-4 text-xs font-semibold uppercase tracking-wider text-blue-700 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/70 rounded-full border border-blue-200 dark:border-blue-800/60">
-                Auckland, New Zealand
+                Relocating to Auckland, January 2027
             </div>
             <h1 class="text-4xl sm:text-6xl font-black tracking-tight mb-4 leading-tight">
                 Hi, I'm <span class="gradient-text">Satnam Singh</span>
             </h1>
-            <h2 class="text-xl sm:text-2xl text-slate-600 dark:text-slate-400 font-medium mb-6">
-                Economics Graduate & Data / Business Analyst
+            <h2 class="text-xl sm:text-2xl text-slate-600 dark:text-slate-400 font-medium mb-4">
+                Economics graduate building data products from New Zealand datasets
             </h2>
+            <p class="text-sm font-medium text-blue-600 dark:text-blue-400 mb-4">
+                Starting a Master of Arts in Economics at Massey University, Auckland, in February 2027.
+            </p>
             <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 mb-8 max-w-2xl leading-relaxed">
-                Currently pursuing a Master of Arts in Economics at Massey University in Auckland. Specialized in data interpretation, quantitative policy reasoning, relational databases (PostgreSQL/SQL), and operational analytics.
+                I combine economics and econometrics with SQL, Python and Power BI. My projects use Stats NZ, Ministry of Transport and regional data to answer operational and policy questions — with methods documented so the work can be checked and reproduced. Seeking a data/business analyst internship in Auckland.
             </p>
             <div class="flex flex-wrap gap-4 justify-center md:justify-start">
                 <a href="#contact" class="px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-xl shadow-md hover:shadow-lg hover:shadow-blue-500/20 hover:-translate-y-0.5 transition-all">
@@ -117,13 +120,20 @@
                 <!-- Project 1: NZ Regional Revenue ETL & Power BI Analytics -->
                 <div class="bg-white dark:bg-darkCard rounded-2xl p-7 shadow-sm hover:shadow-xl border border-slate-200 dark:border-darkCardBorder transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between group">
                     <div>
+                        <div class="mb-4 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-800/60 aspect-video flex items-center justify-center">
+                            <img src="images/nz-data-pipeline.png" alt="NZ Regional Revenue Power BI Dashboard" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 dark:text-slate-500 text-xs p-4 text-center">
+                                <i class="fa-regular fa-image text-2xl mb-2"></i>
+                                <span>Add screenshot: <code>images/nz-data-pipeline.png</code></span>
+                            </div>
+                        </div>
                         <div class="flex justify-between items-start mb-3">
                             <h3 class="text-xl font-bold group-hover:text-primary transition-colors">NZ Regional Revenue ETL & Power BI Analytics</h3>
                             <span class="text-xs px-2.5 py-1 bg-blue-50 dark:bg-blue-950/80 text-primary font-semibold rounded-md border border-blue-100 dark:border-blue-900 shrink-0 ml-2">Python / PostgreSQL 18 / Power BI</span>
                         </div>
-                        <p class="text-xs font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-4">Star Schema Warehouse & DAX Modeling</p>
+                        <p class="text-xs font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-4">Star Schema Warehouse & DAX Modelling</p>
                         <ul class="list-disc list-inside text-slate-600 dark:text-slate-300 space-y-2.5 text-sm mb-6 leading-relaxed">
-                            <li><strong>ETL & Data Modeling:</strong> Built a Python (<code class="px-1.5 py-0.5 bg-slate-100 dark:bg-slate-800 rounded text-blue-600 dark:text-blue-400 font-mono text-xs">psycopg2</code>) ETL pipeline loading New Zealand regional revenue data into a PostgreSQL 18 star schema (<code class="px-1.5 py-0.5 bg-slate-100 dark:bg-slate-800 rounded text-blue-600 dark:text-blue-400 font-mono text-xs">fact_regional_metrics</code>, <code class="px-1.5 py-0.5 bg-slate-100 dark:bg-slate-800 rounded text-blue-600 dark:text-blue-400 font-mono text-xs">dim_region</code>, <code class="px-1.5 py-0.5 bg-slate-100 dark:bg-slate-800 rounded text-blue-600 dark:text-blue-400 font-mono text-xs">dim_category</code>).</li>
+                            <li><strong>ETL & Data Modelling:</strong> Built a Python (<code class="px-1.5 py-0.5 bg-slate-100 dark:bg-slate-800 rounded text-blue-600 dark:text-blue-400 font-mono text-xs">psycopg2</code>) ETL pipeline loading New Zealand regional revenue data into a PostgreSQL 18 star schema (<code class="px-1.5 py-0.5 bg-slate-100 dark:bg-slate-800 rounded text-blue-600 dark:text-blue-400 font-mono text-xs">fact_regional_metrics</code>, <code class="px-1.5 py-0.5 bg-slate-100 dark:bg-slate-800 rounded text-blue-600 dark:text-blue-400 font-mono text-xs">dim_region</code>, <code class="px-1.5 py-0.5 bg-slate-100 dark:bg-slate-800 rounded text-blue-600 dark:text-blue-400 font-mono text-xs">dim_category</code>).</li>
                             <li><strong>Advanced DAX Analytics:</strong> Created dynamic DAX measures (<code class="px-1.5 py-0.5 bg-slate-100 dark:bg-slate-800 rounded text-blue-600 dark:text-blue-400 font-mono text-xs">OFFSET</code>, <code class="px-1.5 py-0.5 bg-slate-100 dark:bg-slate-800 rounded text-blue-600 dark:text-blue-400 font-mono text-xs">WINDOW</code>, <code class="px-1.5 py-0.5 bg-slate-100 dark:bg-slate-800 rounded text-blue-600 dark:text-blue-400 font-mono text-xs">REMOVEFILTERS</code>) to track $29.41M total revenue, 24.89% QoQ growth, and cumulative trajectories across 10 regions.</li>
                             <li><strong>Executive Power BI Dashboard:</strong> Designed a dark-theme interactive report featuring regional slicers, chronological quarter trends (2024-Q1–2025-Q1), and category share breakdowns.</li>
                         </ul>
@@ -136,13 +146,20 @@
                 <!-- Project 2: NZ Port & Maritime Logistics Control Tower -->
                 <div class="bg-white dark:bg-darkCard rounded-2xl p-7 shadow-sm hover:shadow-xl border border-slate-200 dark:border-darkCardBorder transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between group">
                     <div>
+                        <div class="mb-4 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-800/60 aspect-video flex items-center justify-center">
+                            <img src="images/nz-port-control-tower.png" alt="NZ Port & Maritime Logistics Control Tower Dashboard" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 dark:text-slate-500 text-xs p-4 text-center">
+                                <i class="fa-regular fa-image text-2xl mb-2"></i>
+                                <span>Add screenshot: <code>images/nz-port-control-tower.png</code></span>
+                            </div>
+                        </div>
                         <div class="flex justify-between items-start mb-3">
                             <h3 class="text-xl font-bold group-hover:text-primary transition-colors">NZ Port & Maritime Logistics Control Tower</h3>
                             <span class="text-xs px-2.5 py-1 bg-blue-50 dark:bg-blue-950/80 text-primary font-semibold rounded-md border border-blue-100 dark:border-blue-900 shrink-0 ml-2">SQL / Analytics</span>
                         </div>
                         <p class="text-xs font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-4">Supply Chain & Operations BI</p>
                         <ul class="list-disc list-inside text-slate-600 dark:text-slate-300 space-y-2.5 text-sm mb-6 leading-relaxed">
-                            <li>Modeled maritime vessel turnarounds, TEU container throughput, and berth utilization metrics across NZ ports.</li>
+                            <li>Modelled maritime vessel turnarounds, TEU container throughput, and berth utilisation metrics across NZ ports.</li>
                             <li>Executed advanced SQL procedures to detect vessel dwell-time anomalies and calculate demurrage costs.</li>
                             <li>Engineered operational KPI dashboards monitoring terminal efficiency and maritime supply chain bottlenecks.</li>
                         </ul>
@@ -155,14 +172,21 @@
                 <!-- Project 3: NZ Labour Market Analysis -->
                 <div class="bg-white dark:bg-darkCard rounded-2xl p-7 shadow-sm hover:shadow-xl border border-slate-200 dark:border-darkCardBorder transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between group">
                     <div>
+                        <div class="mb-4 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-800/60 aspect-video flex items-center justify-center">
+                            <img src="images/nz-labour-market.png" alt="New Zealand Labour Market Analysis Chart" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 dark:text-slate-500 text-xs p-4 text-center">
+                                <i class="fa-regular fa-image text-2xl mb-2"></i>
+                                <span>Add screenshot: <code>images/nz-labour-market.png</code></span>
+                            </div>
+                        </div>
                         <div class="flex justify-between items-start mb-3">
                             <h3 class="text-xl font-bold group-hover:text-primary transition-colors">New Zealand Labour Market & Econometric Analysis</h3>
                             <span class="text-xs px-2.5 py-1 bg-blue-50 dark:bg-blue-950/80 text-primary font-semibold rounded-md border border-blue-100 dark:border-blue-900 shrink-0 ml-2">Python / Econometrics</span>
                         </div>
                         <p class="text-xs font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-4">Labour Economics & Applied Statistics</p>
                         <ul class="list-disc list-inside text-slate-600 dark:text-slate-300 space-y-2.5 text-sm mb-6 leading-relaxed">
-                            <li>Analyzed NZ macroeconomic employment trends, wage growth metrics, and labor force participation rates.</li>
-                            <li>Applied econometric modeling and time-series analysis to evaluate policy impacts across industry sectors.</li>
+                            <li>Analysed NZ macroeconomic employment trends, wage growth metrics, and labour force participation rates.</li>
+                            <li>Applied econometric modelling and time-series analysis to evaluate policy impacts across industry sectors.</li>
                             <li>Cleaned multi-source statistical datasets and generated executive-ready charts and visual summaries.</li>
                         </ul>
                     </div>
@@ -174,15 +198,22 @@
                 <!-- Project 4: Auckland Traffic Analytics Dashboard -->
                 <div class="bg-white dark:bg-darkCard rounded-2xl p-7 shadow-sm hover:shadow-xl border border-slate-200 dark:border-darkCardBorder transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between group">
                     <div>
+                        <div class="mb-4 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-800/60 aspect-video flex items-center justify-center">
+                            <img src="images/auckland-traffic.png" alt="Auckland Traffic Analytics Dashboard" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 dark:text-slate-500 text-xs p-4 text-center">
+                                <i class="fa-regular fa-image text-2xl mb-2"></i>
+                                <span>Add screenshot: <code>images/auckland-traffic.png</code></span>
+                            </div>
+                        </div>
                         <div class="flex justify-between items-start mb-3">
                             <h3 class="text-xl font-bold group-hover:text-primary transition-colors">Auckland Traffic Analytics Dashboard</h3>
                             <span class="text-xs px-2.5 py-1 bg-blue-50 dark:bg-blue-950/80 text-primary font-semibold rounded-md border border-blue-100 dark:border-blue-900 shrink-0 ml-2">Python / Spatial GIS</span>
                         </div>
-                        <p class="text-xs font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-4">Urban Mobility & Congestion Modeling</p>
+                        <p class="text-xs font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-4">Urban Mobility & Congestion Modelling</p>
                         <ul class="list-disc list-inside text-slate-600 dark:text-slate-300 space-y-2.5 text-sm mb-6 leading-relaxed">
                             <li>Processed regional traffic volume data across major Auckland arterial routes to evaluate peak congestion hours.</li>
                             <li>Engineered temporal aggregation routines to isolate weekday vs. weekend transit trends across key corridors.</li>
-                            <li>Visualized traffic density and bottleneck spatial patterns to inform infrastructure and urban planning insights.</li>
+                            <li>Visualised traffic density and bottleneck spatial patterns to inform infrastructure and urban planning insights.</li>
                         </ul>
                     </div>
                     <a href="https://github.com/Satnam-Singh-Analyst/auckland-traffic-dashboard" target="_blank" class="inline-flex items-center text-primary font-semibold hover:text-blue-700 transition-colors pt-4 border-t border-slate-100 dark:border-slate-800">
@@ -193,15 +224,22 @@
                 <!-- Project 5: Real Estate Price Intelligence -->
                 <div class="bg-white dark:bg-darkCard rounded-2xl p-7 shadow-sm hover:shadow-xl border border-slate-200 dark:border-darkCardBorder transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between group">
                     <div>
+                        <div class="mb-4 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-800/60 aspect-video flex items-center justify-center">
+                            <img src="images/real-estate-intelligence.png" alt="Real Estate Price Intelligence Dashboard" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 dark:text-slate-500 text-xs p-4 text-center">
+                                <i class="fa-regular fa-image text-2xl mb-2"></i>
+                                <span>Add screenshot: <code>images/real-estate-intelligence.png</code></span>
+                            </div>
+                        </div>
                         <div class="flex justify-between items-start mb-3">
                             <h3 class="text-xl font-bold group-hover:text-primary transition-colors">Real Estate Price Intelligence & Dashboard</h3>
                             <span class="text-xs px-2.5 py-1 bg-blue-50 dark:bg-blue-950/80 text-primary font-semibold rounded-md border border-blue-100 dark:border-blue-900 shrink-0 ml-2">Python / Streamlit</span>
                         </div>
-                        <p class="text-xs font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-4">Predictive Modeling & BI</p>
+                        <p class="text-xs font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-4">Predictive Modelling & BI</p>
                         <ul class="list-disc list-inside text-slate-600 dark:text-slate-300 space-y-2.5 text-sm mb-6 leading-relaxed">
                             <li>Developed an interactive Streamlit analytics platform to perform real-time housing valuation and market risk assessment.</li>
-                            <li>Engineered an automated data cleaning pipeline using Pandas to handle missing values, outliers, and scaling.</li>
-                            <li>Implemented OLS multiple linear regression math with dynamic confidence bounds (MAE) and age-depreciation profiling.</li>
+                            <li>Engineered an automated data cleaning pipeline using Pandas to handle missing values, outliers, and normalised scaling.</li>
+                            <li>Implemented OLS multiple linear regression with dynamic confidence bounds (MAE) and age-depreciation profiling.</li>
                         </ul>
                     </div>
                     <a href="https://github.com/Satnam-Singh-Analyst/house-price-analytics" target="_blank" class="inline-flex items-center text-primary font-semibold hover:text-blue-700 transition-colors pt-4 border-t border-slate-100 dark:border-slate-800">
@@ -212,13 +250,20 @@
                 <!-- Project 6: NZ Enterprise Retail Engine -->
                 <div class="bg-white dark:bg-darkCard rounded-2xl p-7 shadow-sm hover:shadow-xl border border-slate-200 dark:border-darkCardBorder transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between group">
                     <div>
+                        <div class="mb-4 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-800/60 aspect-video flex items-center justify-center">
+                            <img src="images/nz-enterprise-retail.png" alt="NZ Enterprise Retail Engine Schema & Results" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 dark:text-slate-500 text-xs p-4 text-center">
+                                <i class="fa-regular fa-image text-2xl mb-2"></i>
+                                <span>Add screenshot: <code>images/nz-enterprise-retail.png</code></span>
+                            </div>
+                        </div>
                         <div class="flex justify-between items-start mb-3">
                             <h3 class="text-xl font-bold group-hover:text-primary transition-colors">NZ Enterprise Retail & Logistics Engine</h3>
                             <span class="text-xs px-2.5 py-1 bg-blue-50 dark:bg-blue-950/80 text-primary font-semibold rounded-md border border-blue-100 dark:border-blue-900 shrink-0 ml-2">PostgreSQL</span>
                         </div>
                         <p class="text-xs font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-4">Relational Architecture & Advanced SQL</p>
                         <ul class="list-disc list-inside text-slate-600 dark:text-slate-300 space-y-2.5 text-sm mb-6 leading-relaxed">
-                            <li>Built a 3NF PostgreSQL schema across 5 tables covering regions, customers, products, and orders incorporating EFTPOS and NZ's 15% GST.</li>
+                            <li>Built a normalised 3NF PostgreSQL schema across 5 tables covering regions, customers, products, and orders incorporating EFTPOS and NZ's 15% GST.</li>
                             <li>Wrote fraud-velocity detection queries using <code class="px-1.5 py-0.5 bg-slate-100 dark:bg-slate-800 rounded text-blue-600 dark:text-blue-400 font-mono text-xs">LAG()</code> and <code class="px-1.5 py-0.5 bg-slate-100 dark:bg-slate-800 rounded text-blue-600 dark:text-blue-400 font-mono text-xs">EXTRACT EPOCH</code>.</li>
                             <li>Calculated 7-day rolling revenue using window functions and segmented customer tiers with <code class="px-1.5 py-0.5 bg-slate-100 dark:bg-slate-800 rounded text-blue-600 dark:text-blue-400 font-mono text-xs">NTILE</code> and <code class="px-1.5 py-0.5 bg-slate-100 dark:bg-slate-800 rounded text-blue-600 dark:text-blue-400 font-mono text-xs">DENSE_RANK</code>.</li>
                         </ul>
@@ -231,15 +276,22 @@
                 <!-- Project 7: SQL Retail Sales Analysis -->
                 <div class="bg-white dark:bg-darkCard rounded-2xl p-7 shadow-sm hover:shadow-xl border border-slate-200 dark:border-darkCardBorder transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between group">
                     <div>
+                        <div class="mb-4 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-800/60 aspect-video flex items-center justify-center">
+                            <img src="images/sql-sales-analysis.png" alt="SQL Retail Sales Analysis Chart" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 dark:text-slate-500 text-xs p-4 text-center">
+                                <i class="fa-regular fa-image text-2xl mb-2"></i>
+                                <span>Add screenshot: <code>images/sql-sales-analysis.png</code></span>
+                            </div>
+                        </div>
                         <div class="flex justify-between items-start mb-3">
-                            <h3 class="text-xl font-bold group-hover:text-primary transition-colors">SQL Retail Sales & Customer Behavior Analysis</h3>
+                            <h3 class="text-xl font-bold group-hover:text-primary transition-colors">SQL Retail Sales & Customer Behaviour Analysis</h3>
                             <span class="text-xs px-2.5 py-1 bg-blue-50 dark:bg-blue-950/80 text-primary font-semibold rounded-md border border-blue-100 dark:border-blue-900 shrink-0 ml-2">SQL / MySQL</span>
                         </div>
                         <p class="text-xs font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-4">EDA & Customer Segmentation</p>
                         <ul class="list-disc list-inside text-slate-600 dark:text-slate-300 space-y-2.5 text-sm mb-6 leading-relaxed">
-                            <li>Designed and cleaned a relational sales dataset to track transactions, demographics, and product revenue trends.</li>
-                            <li>Executed advanced SQL queries utilizing aggregate functions, GROUP BY, and multi-table JOINs for KPI analytics.</li>
-                            <li>Segmented customer purchasing behaviors across order frequencies and revenue tiers to uncover retargeting opportunities.</li>
+                            <li>Designed and cleaned a normalised relational sales dataset to track transactions, demographics, and product revenue trends.</li>
+                            <li>Executed advanced SQL queries utilising aggregate functions, GROUP BY, and multi-table JOINs for KPI analytics.</li>
+                            <li>Segmented customer purchasing behaviours across order frequencies and revenue tiers to uncover retargeting opportunities.</li>
                         </ul>
                     </div>
                     <a href="https://github.com/Satnam-Singh-Analyst/sql-sales-analysis-project" target="_blank" class="inline-flex items-center text-primary font-semibold hover:text-blue-700 transition-colors pt-4 border-t border-slate-100 dark:border-slate-800">
@@ -250,15 +302,22 @@
                 <!-- Project 8: Data Jobs Dashboard Project -->
                 <div class="bg-white dark:bg-darkCard rounded-2xl p-7 shadow-sm hover:shadow-xl border border-slate-200 dark:border-darkCardBorder transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between group">
                     <div>
+                        <div class="mb-4 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-800/60 aspect-video flex items-center justify-center">
+                            <img src="images/data-jobs-dashboard.png" alt="Data Jobs Dashboard Screenshot" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="hidden flex-col items-center justify-center text-slate-400 dark:text-slate-500 text-xs p-4 text-center">
+                                <i class="fa-regular fa-image text-2xl mb-2"></i>
+                                <span>Add screenshot: <code>images/data-jobs-dashboard.png</code></span>
+                            </div>
+                        </div>
                         <div class="flex justify-between items-start mb-3">
                             <h3 class="text-xl font-bold group-hover:text-primary transition-colors">Data Jobs Dashboard Project</h3>
                             <span class="text-xs px-2.5 py-1 bg-blue-50 dark:bg-blue-950/80 text-primary font-semibold rounded-md border border-blue-100 dark:border-blue-900 shrink-0 ml-2">Python / SQL / BI</span>
                         </div>
-                        <p class="text-xs font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-4">Labor Market Analytics & Salary Insights</p>
+                        <p class="text-xs font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-4">Labour Market Analytics & Salary Insights</p>
                         <ul class="list-disc list-inside text-slate-600 dark:text-slate-300 space-y-2.5 text-sm mb-6 leading-relaxed">
-                            <li>Analyzed global data job market trends, top-paying roles, and requested technical skill distributions.</li>
+                            <li>Analysed global data job market trends, top-paying roles, and requested technical skill distributions.</li>
                             <li>Processed large job listing datasets to extract actionable insights on compensation benchmarks across experience levels.</li>
-                            <li>Built clean visualization dashboards to display top in-demand skill combinations for Data & Business Analysts.</li>
+                            <li>Built clean visualisation dashboards to display top in-demand skill combinations for Data & Business Analysts.</li>
                         </ul>
                     </div>
                     <a href="https://github.com/Satnam-Singh-Analyst/Data-Jobs-Dashboard-Project" target="_blank" class="inline-flex items-center text-primary font-semibold hover:text-blue-700 transition-colors pt-4 border-t border-slate-100 dark:border-slate-800">
@@ -283,7 +342,7 @@
                     <i class="fas fa-database"></i>
                 </div>
                 <h3 class="font-bold text-lg mb-2">Databases & SQL</h3>
-                <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">PostgreSQL, MySQL, Star Schema Modeling, CTEs, Window Functions, Joins, Aggregations</p>
+                <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">PostgreSQL, MySQL, Star Schema Modelling, CTEs, Window Functions, Joins, Aggregations</p>
             </div>
 
             <div class="p-6 bg-white dark:bg-darkCard rounded-2xl shadow-sm border border-slate-200 dark:border-darkCardBorder hover:border-blue-500/50 hover:shadow-md transition-all group">
@@ -291,7 +350,7 @@
                     <i class="fas fa-chart-pie"></i>
                 </div>
                 <h3 class="font-bold text-lg mb-2">Data & Analytics</h3>
-                <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Exploratory Data Analysis, Linear Regression, Dynamic Valuation, KPI Tracking, Customer Segmentation</p>
+                <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Exploratory Data Analysis, Linear Regression, Dynamic Valuation, KPI Tracking, Visualisation</p>
             </div>
 
             <div class="p-6 bg-white dark:bg-darkCard rounded-2xl shadow-sm border border-slate-200 dark:border-darkCardBorder hover:border-blue-500/50 hover:shadow-md transition-all group">
@@ -316,7 +375,7 @@
     <section id="experience" class="py-20 bg-slate-100/80 dark:bg-slate-900/40 border-y border-slate-200 dark:border-slate-800">
         <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-12">
             
-            <!-- Work Experience -->
+            <!-- Work Experience (Verify split vs. combined against your Teleperformance employment letter and keep CV + portfolio identical) -->
             <div>
                 <h2 class="text-2xl font-bold mb-8 flex items-center">
                     <i class="fas fa-briefcase text-primary mr-3"></i> Work History
@@ -326,14 +385,14 @@
                         <span class="text-xs text-primary font-bold uppercase tracking-wider">Apr 2026 – Jun 2026</span>
                         <h3 class="font-bold text-lg mt-1">Operations Customer Expert 1</h3>
                         <p class="text-sm font-medium text-slate-500 dark:text-slate-400">Teleperformance Global Business Services (Apple India)</p>
-                        <p class="text-sm text-slate-600 dark:text-slate-300 mt-3 leading-relaxed">Analyzed ticket logs daily to identify operational bottlenecks and brought new starters up to speed on CRM workflows.</p>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mt-3 leading-relaxed">Analysed ticket logs daily to identify operational bottlenecks and brought new starters up to speed on CRM workflows.</p>
                     </div>
 
                     <div class="bg-white dark:bg-darkCard p-6 rounded-2xl border border-slate-200 dark:border-darkCardBorder shadow-sm relative pl-6 border-l-4 border-l-slate-400 dark:border-l-slate-600">
                         <span class="text-xs text-slate-500 font-bold uppercase tracking-wider">Aug 2024 – Apr 2026</span>
                         <h3 class="font-bold text-lg mt-1">Customer Care Executive</h3>
                         <p class="text-sm font-medium text-slate-500 dark:text-slate-400">Teleperformance Global Business Services (Apple India)</p>
-                        <p class="text-sm text-slate-600 dark:text-slate-300 mt-3 leading-relaxed">Handled 40-50 daily contacts, tracking customer issue categories, payments, and warranties cleanly within CRM system logs.</p>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mt-3 leading-relaxed">Handled 40–50 daily contacts, tracking customer issue categories, payments, and warranties cleanly within CRM system logs.</p>
                     </div>
                 </div>
             </div>
@@ -348,14 +407,14 @@
                         <span class="text-xs text-indigo-600 dark:text-indigo-400 font-bold uppercase tracking-wider">Feb 2027 – Jul 2028</span>
                         <h3 class="font-bold text-lg mt-1">Master of Arts – Economics</h3>
                         <p class="text-sm font-medium text-slate-500 dark:text-slate-400">Massey University, Auckland, New Zealand</p>
-                        <p class="text-sm text-slate-600 dark:text-slate-300 mt-3 leading-relaxed">NZQF Level 9 Research Pathway focusing on Econometrics, Economic Research, and Policy Analysis.</p>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mt-3 leading-relaxed">NZQF Level 9 Research Pathway specialising in Econometrics, Economic Research, and Policy Analysis.</p>
                     </div>
 
                     <div class="bg-white dark:bg-darkCard p-6 rounded-2xl border border-slate-200 dark:border-darkCardBorder shadow-sm relative pl-6 border-l-4 border-l-slate-400 dark:border-l-slate-600">
                         <span class="text-xs text-slate-500 font-bold uppercase tracking-wider">Graduated Jun 2024</span>
                         <h3 class="font-bold text-lg mt-1">Bachelor of Arts – Economics</h3>
                         <p class="text-sm font-medium text-slate-500 dark:text-slate-400">Chandigarh University, Punjab, India</p>
-                        <p class="text-sm text-slate-600 dark:text-slate-300 mt-3 leading-relaxed">CGPA: 7.56/10 (NZQF Level 7 Equivalent). Focused on Statistics, Quantitative Methods, and Econometrics.</p>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mt-3 leading-relaxed">CGPA: 7.58/10. Focused on Statistics, Quantitative Methods, and Econometrics.</p>
                     </div>
                 </div>
             </div>
@@ -365,11 +424,28 @@
 
     <!-- Contact Section -->
     <section id="contact" class="py-20 max-w-4xl mx-auto px-4">
-        <div class="text-center mb-12">
+        <div class="text-center mb-10">
             <h2 class="text-3xl font-bold tracking-tight sm:text-4xl">Get In Touch</h2>
             <p class="text-slate-600 dark:text-slate-400 mt-3 max-w-lg mx-auto">
                 Open to Data Analyst & Business Analyst opportunities across Auckland, New Zealand.
             </p>
+            <p class="text-sm font-semibold text-primary mt-2">
+                Available full-time November–February for a summer internship.
+            </p>
+
+            <!-- Direct Contact Links -->
+            <div class="flex flex-wrap items-center justify-center gap-4 mt-6">
+                <!-- Replace your.email@example.com with your actual email address -->
+                <a href="mailto:your.email@example.com" class="inline-flex items-center px-4 py-2 rounded-xl bg-white dark:bg-darkCard border border-slate-200 dark:border-darkCardBorder text-sm font-medium hover:border-primary hover:text-primary transition-colors shadow-sm">
+                    <i class="fa-solid fa-envelope mr-2 text-primary"></i>your.email@example.com
+                </a>
+                <a href="https://github.com/Satnam-Singh-Analyst" target="_blank" class="inline-flex items-center px-4 py-2 rounded-xl bg-white dark:bg-darkCard border border-slate-200 dark:border-darkCardBorder text-sm font-medium hover:border-primary hover:text-primary transition-colors shadow-sm">
+                    <i class="fab fa-github mr-2"></i>GitHub
+                </a>
+                <a href="https://linkedin.com/in/satnam-singh-3b124a230" target="_blank" class="inline-flex items-center px-4 py-2 rounded-xl bg-white dark:bg-darkCard border border-slate-200 dark:border-darkCardBorder text-sm font-medium hover:border-primary hover:text-primary transition-colors shadow-sm">
+                    <i class="fab fa-linkedin mr-2 text-blue-600 dark:text-blue-400"></i>LinkedIn
+                </a>
+            </div>
         </div>
 
         <!-- Contact Form -->
@@ -430,3 +506,4 @@
     </script>
 </body>
 </html>
+
